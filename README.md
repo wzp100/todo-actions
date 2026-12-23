@@ -4,7 +4,7 @@
 
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1-6BA539)](openapi.yaml)
 [![Microsoft Graph](https://img.shields.io/badge/Microsoft-Graph-00A4EF)](https://learn.microsoft.com/graph/overview)
-[![License: MIT](https://img.shields.io/badge/License-MIT-black)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-black)](LICENSE)
 
 ## 这是什么
 本仓库**不包含后端服务代码**，仅提供一份可复用的 `OpenAPI 3.1` 接口定义文件：`openapi.yaml`。
@@ -34,7 +34,7 @@ OpenAPI 版本：`1.0.2`（见 `openapi.yaml`）
 - `openapi.yaml`：OpenAPI 3.1 定义（server：`https://graph.microsoft.com/v1.0`）
 - `prompt.md`：推荐的 Actions 提示词（偏“待办/提醒助手”行为）
 - `PRIVACY_POLICY.md`：隐私政策（面向 Actions/集成场景）
-- `LICENSE`：MIT License
+- `LICENSE`：MITNC-1.0 (No Claude)
 
 ## 推荐提示词（Actions Instructions）
 如果你在 ChatGPT Actions 里导入了本项目的 OpenAPI，建议把 `prompt.md` 的内容粘贴到该 Action 的 `Instructions`，让模型在创建/更新任务时更稳定（例如：先选清单、尽量避免重复、只在必要时设置提醒）。
@@ -147,4 +147,4 @@ curl -sS "https://graph.microsoft.com/v1.0/me/todo/lists/$LIST_ID/tasks?\
 见 `PRIVACY_POLICY.md`。
 
 ## 许可证
-MIT License，见 `LICENSE`。
+MITNC-1.0 (No Claude)，见 `LICENSE`。
